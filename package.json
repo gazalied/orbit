@@ -1,0 +1,6 @@
+{
+ "name":"orbit-delivery","version":"1.0.0","private":true,"type":"module",
+ "scripts":{"dev":"vite --host 127.0.0.1","build":"vite build","test":"node --test tests/*.test.mjs"},
+ "dependencies":{"react":"19.2.6","react-dom":"19.2.6","lucide-react":"1.31.0","maplibre-gl":"5.6.1","three":"0.128.0"},
+ "devDependencies":{"vite":"8.0.13"}
+}

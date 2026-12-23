@@ -1,0 +1,5 @@
+name = "orbit-tracking-relay"
+main = "worker.ts"
+compatibility_date = "2025-12-01"
+[vars]
+ALLOWED_ORIGIN = "https://gazalied.github.io"
